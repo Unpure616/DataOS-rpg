@@ -127,6 +127,9 @@ label start:
     data "if this is your first time playing"
     data "than here is some simple questions, you'll get answers to"
     menu ask_question:
+        "fights?":
+            data "heres a pratice fight"
+            jump fight
         data "Any questions before we begin?"
         "game mechanics?":
             data "you can find out by going to the 'instrcutions' menu" with dissolve 

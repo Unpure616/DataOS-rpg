@@ -5,6 +5,20 @@ image bossplacebug:
     ease .5 yoffset 10
     ease .5 yoffset 0
     repeat
+image bug1:
+    animation
+    "art/bug1.png"
+    yoffset 0
+    ease .5 yoffset 10
+    ease .5 yoffset 0
+    repeat
+image mbug3:
+    animation
+    "art/mbug3.png"
+    yoffset 0
+    ease .5 yoffset 10
+    ease .5 yoffset 0
+    repeat
 
 transform defeat:
     yoffset 0 alpha 1 rotate 0
@@ -20,6 +34,8 @@ label fight:
     stop music
     play music bug_bing loop
     show bossplacebug at truecenter
+    show bug1 at left
+    show mbug3 at  right 
     python:
         charmax_HP = 1000
         char_HP = 1000
@@ -36,6 +52,13 @@ label fight:
             break
             
     play audio placebug 
+    show bug1 at defeat 
+    show mbug3 at defeat
     show bossplacebug at defeat
     
     "bugking" "wow what an asshole!"
+    hide bug1 
+    hide mbug3
+    hide bossplacebug 
+    stop music
+    jump ask_question
